@@ -53,8 +53,8 @@ class AudioPlayerService extends BaseAudioHandler {
   Future<AudioPlayerService> init() async {
     final PackageInfo packageInfo = await PackageInfo.fromPlatform();
     final String channelId = "${packageInfo.packageName}.audio";
-    return await AudioService.init(
-      builder: () => AudioPlayerService(),
+    await AudioService.init(
+      builder: () => this,
       config: AudioServiceConfig(
         androidNotificationChannelId: channelId,
         // Replace with your app's package name
@@ -65,6 +65,7 @@ class AudioPlayerService extends BaseAudioHandler {
         androidNotificationIcon: 'mipmap/ic_launcher',
       ),
     );
+    return this;
   }
 
   /// Clear the current audio sources.
