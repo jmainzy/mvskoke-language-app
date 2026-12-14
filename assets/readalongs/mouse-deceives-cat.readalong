@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<read-along version="1.2">
+    <meta name="generator" content="@readalongs/studio (cli) 1.2.2" id="meta0"/>
+    <text xml:lang="und" fallback-langs="und" id="t0">
+        <body id="t0b0">
+            <div type="page" id="t0b0d0">
+                <p id="t0b0d0p0">
+                    <s id="t0b0d0p0s0"><w id="t0b0d0p0s0w0" ARPABET="AA" time="0.37" dur="0.2">A</w> <w id="t0b0d0p0s0w1" ARPABET="M OW UW S EY" time="0.57" dur="0.22">Mouse</w> <w id="t0b0d0p0s0w2" ARPABET="D EY CH EY IY V EY S" time="0.79" dur="0.67">Deceives</w> <w id="t0b0d0p0s0w3" ARPABET="AA" time="1.99" dur="0.1">a</w> <w id="t0b0d0p0s0w4" ARPABET="CH AA T" time="2.09" dur="0.19">Cat</w></s>
+                </p>
+                <p id="t0b0d0p1">
+                    <s id="t0b0d0p1s0"><w id="t0b0d0p1s0w0" ARPABET="CH EY S S UW CH EY" time="3.31" dur="1.01">Cessuce</w> <w id="t0b0d0p1s0w1" ARPABET="EY M" time="4.32" dur="0.18">em</w> <w id="t0b0d0p1s0w2" ARPABET="V D EY T V" time="4.6" dur="0.65">vretv</w> <w id="t0b0d0p1s0w3" ARPABET="UW EY W V" time="5.67" dur="0.42">uewv</w> <w id="t0b0d0p1s0w4" ARPABET="EY S CH V OW K V" time="6.09" dur="1.36">escvokv</w> <w id="t0b0d0p1s0w5" ARPABET="V CH V N K EY T" time="8.34" dur="0.76">vcvnkēt</w> <w id="t0b0d0p1s0w6" ARPABET="UW EY W V T" time="9.34" dur="0.62">uewvt</w> <w id="t0b0d0p1s0w7" ARPABET="OW CH V T EY N HH" time="10.43" dur="0.75">ocvten,</w></s><s do-not-align="true" id="t0b0d0p1s0" sentence-id="t0b0d0p1s0" class="sentence__translation editable__translation" xml:lang="eng">A bucket of water was in a mouse’s path,
+
+</s>
+                </p>
+                <p id="t0b0d0p2">
+                    <s id="t0b0d0p2s0"><w id="t0b0d0p2s0w0" ARPABET="CH EY S S UW CH EY T" time="12.01" dur="0.8">cessucet</w> <w id="t0b0d0p2s0w1" ARPABET="AA" time="13.08" dur="0.44">a</w> <w id="t0b0d0p2s0w2" ARPABET="AA K L AA T K EY T" time="13.52" dur="0.87">aklatket</w> <w id="t0b0d0p2s0w3" ARPABET="OW M IY Y EY T" time="14.39" dur="0.69">omiyet</w> <w id="t0b0d0p2s0w4" ARPABET="AA K HH OW T OW S EY P EY T" time="15.46" dur="1.26">akhotosēpet</w> <w id="t0b0d0p2s0w5" ARPABET="AA K" time="16.98" dur="0.32">ak</w>-<w id="t0b0d0p2s0w6" ARPABET="AA D OW F HH" time="17.3" dur="0.66">arof,</w></s><s do-not-align="true" id="t0b0d0p2s0" sentence-id="t0b0d0p2s0" class="sentence__translation editable__translation" xml:lang="eng">and the mouse had fallen in, and when he had gotten very tired from swimming,
+
+</s>
+                </p>
+            <graphic url="image-a-mouse-deceive-20261214143611-0.jpg"/></div>
+            <div type="page" id="t0b0d1">
+                <p id="t0b0d1p0">
+                    <s id="t0b0d1p0s0"><w id="t0b0d1p0s0w0" ARPABET="P OW S EY T" time="18.91" dur="0.77">poset</w> <w id="t0b0d1p0s0w1" ARPABET="EY M" time="20.01" dur="0.14">em</w> <w id="t0b0d1p0s0w2" ARPABET="V L AA K EY N HH" time="20.15" dur="0.77">vlaken,</w> “<w id="t0b0d1p0s0w3" ARPABET="AA" time="21.41" dur="0.38">A</w> <w id="t0b0d1p0s0w4" ARPABET="V CH AA K" time="21.79" dur="0.45">vcak</w>-<w id="t0b0d1p0s0w5" ARPABET="EY S V T EY T" time="22.24" dur="0.99">ēsvtet</w> <w id="t0b0d1p0s0w6" ARPABET="CH V P V P EY P V CH CH V S" time="23.23" dur="1.26">cvpvpepvccvs</w>” <w id="t0b0d1p0s0w7" ARPABET="CH EY S S EY T" time="24.74" dur="0.58">cesset</w> <w id="t0b0d1p0s0w8" ARPABET="K IY CH EY N HH" time="25.32" dur="0.61">kicen,</w></s><s do-not-align="true" id="t0b0d1p0s0" sentence-id="t0b0d1p0s0" class="sentence__translation editable__translation" xml:lang="eng">a cat came up: “Take me out and you can eat me,” the mouse said,
+
+</s>
+                </p>
+            <graphic url="image-a-mouse-deceive-20261214143611-1.jpg"/></div>
+            <div type="page" id="t0b0d2">
+                <p id="t0b0d2p0">
+                    <s id="t0b0d2p0s0"><w id="t0b0d2p0s0w0" ARPABET="P OW S EY T" time="27.71" dur="0.69">poset</w> <w id="t0b0d2p0s0w1" ARPABET="AA" time="28.88" dur="0.53">a</w> <w id="t0b0d2p0s0w2" ARPABET="AA K" time="29.41" dur="0.1">ak</w>-<w id="t0b0d2p0s0w3" ARPABET="EY S EY N HH" time="29.51" dur="0.67">ēsen,</w> “<w id="t0b0d2p0s0w4" ARPABET="CH V L V CH P EY" time="31.16" dur="0.6">Cvlvcpē</w> <w id="t0b0d2p0s0w5" ARPABET="HH EY D EY T" time="31.76" dur="0.7">hē̜ret</w> <w id="t0b0d2p0s0w6" ARPABET="OW N K V HH" time="32.46" dur="0.38">onkv,</w> <w id="t0b0d2p0s0w7" ARPABET="CH V T AA K W V K EY CH EY T S K EY N" time="33.74" dur="1.75">cvtakwvkēcetsken</w> <w id="t0b0d2p0s0w8" ARPABET="CH V K AA D P OW F HH" time="35.82" dur="1.02">cvkarpof,</w></s><s do-not-align="true" id="t0b0d2p0s0" sentence-id="t0b0d2p0s0" class="sentence__translation editable__translation" xml:lang="eng">and the cat took it out. “I’m very wet. Lay me down, and when I’m dry,
+
+</s>
+                </p>
+                <p id="t0b0d2p1">
+                    <s id="t0b0d2p1s0"><w id="t0b0d2p1s0w0" ARPABET="CH V P V P EY P V CH CH V S" time="37.3" dur="1.17">cvpvpepvccvs</w>” <w id="t0b0d2p1s0w1" ARPABET="K IY CH EY N HH" time="38.47" dur="0.81">kicen,</w></s><s do-not-align="true" id="t0b0d2p1s0" sentence-id="t0b0d2p1s0" class="sentence__translation editable__translation" xml:lang="eng">you can eat me,” he said to him.</s>
+                </p>
+            <graphic url="image-a-mouse-deceive-20261214143611-2.jpg"/></div>
+            <div type="page" id="t0b0d3">
+                <p id="t0b0d3p0">
+                    <s id="t0b0d3p0s0"><w id="t0b0d3p0s0w0" ARPABET="T AA K W V K EY CH EY T" time="41.42" dur="1.07">takwvkēcet</w> “<w id="t0b0d3p0s0w1" ARPABET="HH OW M P EY T V" time="43.28" dur="0.92">Hompetv</w> <w id="t0b0d3p0s0w2" ARPABET="V N HH EY CH K EY S" time="44.2" dur="1.17">vnheckēs</w>” <w id="t0b0d3p0s0w3" ARPABET="K OW M EY T" time="45.37" dur="0.55">komēt</w></s><s do-not-align="true" id="t0b0d3p0s0" sentence-id="t0b0d3p0s0" class="sentence__translation editable__translation" xml:lang="eng">And [the cat] lay him down thinking, “I’ve found food,”</s>
+                </p>
+            <graphic url="image-a-mouse-deceive-20261214143611-3.jpg"/></div>
+            <div type="page" id="t0b0d4">
+                <p id="t0b0d4p0">
+                    <s id="t0b0d4p0s0"><w id="t0b0d4p0s0w0" ARPABET="P OW S EY" time="46.23" dur="0.47">pose</w> <w id="t0b0d4p0s0w1" ARPABET="T AA T" time="46.7" dur="0.39">tat</w> <w id="t0b0d4p0s0w2" ARPABET="Y V HH IY K EY P EY T" time="48.12" dur="0.78">yvhikē̜pet</w> <w id="t0b0d4p0s0w3" ARPABET="T AA K W AA K K EY T" time="49.39" dur="1.09">takwakket</w> <w id="t0b0d4p0s0w4" ARPABET="EY S T AA K N OW HH CH EY N" time="50.48" dur="1.19">estaknohcen</w></s><s do-not-align="true" id="t0b0d4p0s0" sentence-id="t0b0d4p0s0" class="sentence__translation editable__translation" xml:lang="eng">and lying there purring, the cat went to sleep,
+
+</s>
+                </p>
+                <p id="t0b0d4p1">
+                    <s id="t0b0d4p1s0"><w id="t0b0d4p1s0w0" ARPABET="CH EY S S UW CH EY" time="52.91" dur="0.47">cessuce</w> <w id="t0b0d4p1s0w1" ARPABET="T AA T" time="53.38" dur="0.64">tat</w> <w id="t0b0d4p1s0w2" ARPABET="V Y EY P V T EY S" time="54.02" dur="1.25">vyēpvtēs</w>.</s><s do-not-align="true" id="t0b0d4p1s0" sentence-id="t0b0d4p1s0" class="sentence__translation editable__translation" xml:lang="eng">and the mouse went away.
+
+</s>
+                </p>
+            <graphic url="image-a-mouse-deceive-20261214143611-4.jpg"/></div>
+        </body>
+    </text>
+</read-along>
