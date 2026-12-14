@@ -141,12 +141,22 @@ class ContentService {
   }
 
   Future<ContentItem?> getContentById(String id) async {
-    return stories.firstWhere((story) => story.id == id);
+    try {
+      return stories.firstWhere((story) => story.id == id);
+    } catch (e) {
+      log.w('ContentItem not found for id: $id');
+      return null;
+    }
   }
 
   Future<MediaObject?> getMediaById(String id) async {
     log.i('getMediaById: id = $id');
-    return mediaItems.firstWhere((media) => media.id == id);
+    try {
+      return mediaItems.firstWhere((media) => media.id == id);
+    } catch (e) {
+      log.w('MediaObject not found for id: $id');
+      return null;
+    }
   }
 
   Future<AudioSource> getAudioSource(String mediaId) async {

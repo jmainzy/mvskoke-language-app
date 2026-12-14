@@ -51,6 +51,11 @@ class AudioPlayerService extends BaseAudioHandler {
   /// Initializes the audio player service.
   ///
   Future<AudioPlayerService> init() async {
+    if (kIsWeb) {
+      // Skip AudioService initialization on web
+      return this;
+    }
+    
     final PackageInfo packageInfo = await PackageInfo.fromPlatform();
     final String channelId = "${packageInfo.packageName}.audio";
     return await AudioService.init(
