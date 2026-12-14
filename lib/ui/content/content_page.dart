@@ -158,6 +158,11 @@ class ContentPageState extends State<ContentPage> with WidgetsBindingObserver {
   }
 
   void _showWordDefinition(String word, Rect bounds) {
+    final wordDef = manager.getWord(word);
+    if (wordDef == null) {
+      log.w('Word not found in index: $word');
+      return;
+    }
     _hideWordDefinition();
     final overlay = Overlay.of(context);
     final overlayBox = overlay.context.findRenderObject() as RenderBox;
@@ -173,7 +178,7 @@ class ContentPageState extends State<ContentPage> with WidgetsBindingObserver {
             MediaQuery.paddingOf(overlayContext),
           ),
           child: WordWidget(
-            word: manager.getWord(word)!,
+            word: wordDef,
             onHide: _hideWordDefinition,
           ),
         ),
