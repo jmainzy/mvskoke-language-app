@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:audio_service/audio_service.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:mvskoke_language_app/models/enums.dart';
 import 'package:mvskoke_language_app/notifiers/play_button_notifier.dart';
@@ -95,6 +96,7 @@ class AudioManager {
   }
 
   void _listenToCurrentPosition() {
+    if (kIsWeb) return;
     AudioService.position.listen((position) {
       final oldState = progressNotifier.value;
       progressNotifier.value = ProgressBarState(
